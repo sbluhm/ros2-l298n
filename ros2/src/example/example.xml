@@ -1,0 +1,10 @@
+<library path="example">
+  <class name="example/UtilityMotorHardware"
+         type="example::UtilityMotorHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Utility motor hardware
+    </description>
+  </class>
+
+</library>
